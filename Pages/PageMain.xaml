@@ -1,0 +1,64 @@
+﻿<!-- Главное меню после входа -->
+<Page x:Class="Shoes_shop.Pages.PageMain"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Shoes_shop.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageMain">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> <!-- Шапка с именем и выходом -->
+            <RowDefinition Height="*"/> <!-- Кнопки навигации -->
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#7FFF00" Padding="15"> <!-- Верхняя зелёная полоса -->
+            <Grid>
+
+                <TextBlock x:Name="TbUserName"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           FontFamily="Times New Roman"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/> <!-- Сюда code-behind пишет ФИО пользователя -->
+
+                <Button Content="Выйти"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center"
+                        Padding="18,6"
+                        Background="#00FA9A"
+                        FontFamily="Times New Roman"
+                        Click="BtnLogout_Click"/> <!-- Сброс сессии и переход на LoginWindow -->
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="1"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"> <!-- Кнопки по центру экрана -->
+
+            <Button Content="Товары"
+                    FontSize="20"
+                    Padding="35,15"
+                    Margin="0,0,0,20"
+                    Width="200"
+                    Background="#00FA9A"
+                    FontFamily="Times New Roman"
+                    Click="BtnProducts_Click"/> <!-- Открывает PageProduct -->
+
+            <Button x:Name="BtnOrders"
+                    Content="Заказы"
+                    FontSize="20"
+                    Padding="35,15"
+                    Width="200"
+                    Background="#00FA9A"
+                    FontFamily="Times New Roman"
+                    Visibility="Collapsed"
+                    Click="BtnOrders_Click"/> <!-- По умолчанию скрыта; Visible для менеджера/админа в code-behind -->
+
+        </StackPanel>
+    </Grid>
+</Page>

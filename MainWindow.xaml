@@ -1,0 +1,17 @@
+﻿<!-- Главное окно: контейнер с Frame для навигации по страницам -->
+<Window x:Class="Shoes_shop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Shoes_shop"
+        mc:Ignorable="d"
+        Title="Обувной Магазин" Height="700" Width="900" Icon="/Icon.png"> <!-- Заголовок, размер, иконка -->
+    <Grid> <!-- Сетка для размещения дочерних элементов -->
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center"> <!-- Резервная панель (пустая) -->
+        </StackPanel>
+
+        <Frame x:Name="FrmMain" Grid.Row="1" NavigationUIVisibility="Hidden"/> <!-- Область, куда загружаются Page (Login, Main, Product...) -->
+    </Grid>
+</Window>

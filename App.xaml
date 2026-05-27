@@ -1,0 +1,19 @@
+﻿<!-- Корневой элемент WPF-приложения -->
+<Application x:Class="Shoes_shop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Shoes_shop"
+             StartupUri="MainWindow.xaml"> <!-- Окно, которое открывается при старте -->
+    <Application.Resources> <!-- Глобальные ресурсы (стили) для всех окон и страниц -->
+        <!--Style for default Button-->
+        <Style TargetType="Button" x:Key="mainBtn"> <!-- Именованный стиль кнопок; подключается через Style="{StaticResource mainBtn}" -->
+            <Setter Property="Width" Value="200"/> <!-- Ширина кнопки -->
+            <Setter Property="FontFamily" Value="Tahoma"/> <!-- Шрифт -->
+            <Setter Property="Foreground" Value="White"/> <!-- Цвет текста -->
+            <Setter Property="Background" Value="#FFFF4A6D"/> <!-- Розовый фон -->
+            <Setter Property="FontSize" Value="17"/> <!-- Размер шрифта -->
+            <Setter Property="Height" Value="35"/> <!-- Высота -->
+            <Setter Property="Margin" Value="5"/> <!-- Отступы вокруг кнопки -->
+        </Style>
+    </Application.Resources>
+</Application>
